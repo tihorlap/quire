@@ -22,4 +22,12 @@ I gave Claude the assignment and asked it to build the project. **Claude wrote m
 
 ## My own checks and decisions
 
-TO-DO (Rohit): replace this line with what you tested yourself, in which browser, what you found, and any choice you made or changed.
+I set the direction and Claude did most of the coding. After the first version worked, I asked for the design to be improved. The login page, document list and editor toolbar were redone as a result.
+
+I ran the app on my own Windows computer and checked these by hand:
+
+- Formatting stays after a page refresh.
+- An imported file opens as an editable document.
+- A document shared from Asha to Ben can be edited by Ben in a second window.
+- After I changed Ben to "Can view", he could no longer edit.
+- An image file is refused with a clear message.
