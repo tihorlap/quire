@@ -1,0 +1,90 @@
+@import 'tailwindcss';
+@source '../js';
+
+@theme {
+    --font-sans: 'Figtree', system-ui, sans-serif;
+    --font-page: 'Literata', Georgia, serif;
+    --color-ink: #14262b;
+    --color-muted: #566a70;
+    --color-line: #d3dddf;
+    --color-desk: #e9eff0;
+    --color-brand: #0f5257;
+    --color-brand-dark: #0a3b3f;
+    --color-tint: #d9ecec;
+    --color-coral: #ffd9c7;
+    --color-danger: #b3261e;
+}
+
+@layer base {
+    body {
+        @apply bg-desk font-sans text-ink antialiased;
+    }
+    button:not(:disabled) {
+        cursor: pointer;
+    }
+    :focus-visible {
+        outline: 2px solid var(--color-brand);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .btn,
+    .btn-primary,
+    .btn-plain {
+        @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-4 font-semibold whitespace-nowrap disabled:opacity-50;
+    }
+    .btn-primary {
+        @apply bg-brand text-white hover:bg-brand-dark;
+    }
+    .btn-plain {
+        @apply border border-line bg-white hover:border-brand hover:text-brand;
+    }
+    .input {
+        @apply block min-h-10 w-full rounded-lg border border-[#a9babd] bg-white px-3;
+    }
+}
+
+/* The written page. Shared by the editor in both edit and read-only mode. */
+.page .tiptap {
+    @apply min-h-[60vh] font-page text-[1.0625rem] leading-[1.7] outline-none;
+}
+.page .tiptap > * + * {
+    margin-top: 0.8em;
+}
+.page .tiptap h1 {
+    @apply text-[2rem] leading-tight font-bold;
+}
+.page .tiptap h2 {
+    @apply text-2xl leading-snug font-bold;
+    margin-top: 1.3em;
+}
+.page .tiptap h3 {
+    @apply text-xl leading-snug font-bold;
+    margin-top: 1.2em;
+}
+.page .tiptap ul {
+    @apply list-disc pl-6;
+}
+.page .tiptap ol {
+    @apply list-decimal pl-6;
+}
+.page .tiptap li + li {
+    margin-top: 0.25em;
+}
+.page .tiptap blockquote {
+    @apply border-l-4 border-line pl-4 text-muted;
+}
+.page .tiptap code {
+    @apply rounded bg-desk px-1 font-mono text-[0.9em];
+}
+.page .tiptap pre {
+    @apply overflow-x-auto rounded-lg bg-desk p-4;
+}
+.page .tiptap hr {
+    @apply border-line;
+}
+.page .tiptap p.is-editor-empty:first-child::before {
+    @apply pointer-events-none float-left h-0 text-muted;
+    content: attr(data-placeholder);
+}

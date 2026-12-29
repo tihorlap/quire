@@ -1,0 +1,31 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite",
+        "test": "vitest run"
+    },
+    "devDependencies": {
+        "@fontsource-variable/figtree": "^6.0.0",
+        "@fontsource-variable/literata": "^6.0.2",
+        "@lucide/vue": "^1.96.0",
+        "@tailwindcss/vite": "^4.3.5",
+        "@tiptap/extension-placeholder": "^3.35.3",
+        "@tiptap/html": "^3.35.3",
+        "@tiptap/pm": "^3.35.3",
+        "@tiptap/starter-kit": "^3.35.3",
+        "@tiptap/vue-3": "^3.35.3",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "jsdom": "^31.3.0",
+        "laravel-vite-plugin": "^3.2.2",
+        "mammoth": "^1.13.1",
+        "marked": "^18.4.5",
+        "tailwindcss": "^4.3.5",
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2",
+        "vue": "^3.5.48",
+        "vue-router": "^5.7.7"
+    }
+}
